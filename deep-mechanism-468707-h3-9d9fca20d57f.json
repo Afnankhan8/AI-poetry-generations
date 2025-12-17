@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "deep-mechanism-468707-h3",
+  "private_key_id": "9d9fca20d57f9f334009ec214718862f71816b5a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDG6h+nMyOm54T2\n8DcIPsiTugijVkJvXnKJVuhATnm3v+sFV0gnyBN//h+bskS1hUBqRVj49+DyvZmL\nFFG1jdgCP/Kkooz2nClB2d+U1FKVXXLmtC8B51ck5jSdc5qsqzEtfsDibg316hVK\nxUfK4h4QcMbKiwSF26Njz6UB5V4oWxx7UW+IG9S6i91zdvl5klvkZvrcDzCI+ais\n7SoWNKG+Kna4PpGWNm4n8RdLHtdNiaRccBIUurPbPZN+KpUSqFVif4O0Fn61oOIa\n80hNuXfexld5+co/C0/w1DGtzwkuX6V2NIYSTWNo4KCl37jgPOidPxidvxFEzAmv\nO/4DAvfBAgMBAAECggEAO6TKFvVzlEFJkk3XAobo17rpiih8RS6Zw2qmu1mMj7dh\nPjm8rgkFJ9TIH4Rlq9Qny3W9xvF0pvSJDLXsBjdg9NO96vW+tNeAW3l73AGKPbVG\nlbyjd7upWqwYTLn0QCAY395o8bw0PW+SMNhUvZXtk9ptESB8G7MPHAeQH7Bp+klH\n7xahA8lPf28LFR5zsB5GxccpS9JxLDnnBwI0BbBp27vLzt1pSh1fcI3T38EOCDWR\nP+fyH2TSyAYn3wYKBRzPSr7AaVm2fExXj4ay1Rc6HGMHsh6V2rGmhEoFpNxIAWnN\nx6WZKyyZfA1ULySAngjcNXsXCsSJVD4lSEoM2EB1/QKBgQDxaoSk7nUS+GCCPK8/\nI8ConXGRqyL3D4jjgpW/5esqRPmgLu0+0JJNziDa8cxNd97N9+EiUkQlDioob/UG\nYarSski3DxoEIoFdTeCf8XY+XNah1PmNYJ1iXtg626rJoLo9D9gdrEcIgIHPbffA\nvR+4PPfUd6Efn+PdkCtHwtftGwKBgQDS7lKD/Jb2y8odFaUNOH6+Y4dG4+9F4XZ1\ntn/dP1Pu+/NXjOkM86UfS+w9KXyr7Hhqbd7OhcGod4a2HdsvrlxoyGRn8SEdISmN\nN+ttfh6uLBxJuWXnQz3GuTqCW6wL/sB54GwOV/VVNM3b7wkMfevZ73HfLQo7eRBU\nKWRBIYzIUwKBgHEsUUCMdR/OhlenoTQFS7UAEhSK2NpfUvns5szOOR9YtHlOZnPT\nDTMiVa6uOet7LVz7PnR7gmyopkTMr14tfQpG/+WpU7XqgyC9eHcimB8GIKw/Djoj\nt8Q82DtHbVoWWhh0DAllEOvAappWYBXf0zXohvn4lvUfXJAqnM+IXPdPAoGAP41y\n6zWVvrJUKUM2Qa998JtITQGsPB/cc0cTa3QDNARRo1VfenmGjNFxUlRHrf1HormL\n4inG2Z15xzFjsxAT47ZNGkw6r+4n+NaaZpkTYWME+umTXIST/mYczN4WDl8pWw9V\nP1UdJBkO1W9GCK9/+l/8rUOCy7yEQPdfr4gOROUCgYAJDLTC8UF2It7gabCuQ/YH\n5ShrKpRCLaYgWV5lhLQs9/YA41pqyWViMR4lO0/Uvbf/fJX65kkvOu7KIXB6+ey7\nWgKJABNViWdXfnptj/AXVelpElhT5ZDHdZcWSZyY0g9Z8zZXc7vIi9sOx39Iy1/l\nhWBP0UDxavObSrGgxv+o0A==\n-----END PRIVATE KEY-----\n",
+  "client_email": "vision-api-sa@deep-mechanism-468707-h3.iam.gserviceaccount.com",
+  "client_id": "106473629153563055584",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vision-api-sa%40deep-mechanism-468707-h3.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

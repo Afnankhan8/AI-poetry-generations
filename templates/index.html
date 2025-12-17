@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Poetry Booth</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="floating-elements">
+        <div class="floating-element el-1"></div>
+        <div class="floating-element el-2"></div>
+        <div class="floating-element el-3"></div>
+        <div class="floating-element el-4"></div>
+        <div class="floating-element el-5"></div>
+    </div>
+    
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
+    <!-- Main Container -->
+    <div class="app-container">
+        <!-- Start Section -->
+        <section id="start-section" class="section active">
+            <div class="start-container">
+                <div class="logo-container">
+                    <div class="logo">
+                        <i class="fas fa-camera-retro"></i>
+                    </div>
+                    <h1 class="logo-text">AI Poetry Booth</h1>
+                    <p class="subtitle">Create your personalized poem with AI</p>
+                </div>
+                
+                <button id="start-btn" class="btn btn-primary btn-large">
+                    <i class="fas fa-play-circle"></i> Start Experience
+                </button>
+                
+                <!-- Animated Particles -->
+                <div class="particles-container">
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instruction Section -->
+        <section id="instruction-section" class="section">
+            <div class="instruction-container">
+                <div class="header">
+                    <h1>How It Works</h1>
+                    <p>Follow these simple steps to create your poem</p>
+                </div>
+                
+                <div class="instruction-content">
+                    <ul class="instruction-list">
+                        <li>
+                            <div class="instruction-icon">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <span class="instruction-text">Position yourself in the frame</span>
+                        </li>
+                        <li>
+                            <div class="instruction-icon">
+                                <i class="fas fa-smile"></i>
+                            </div>
+                            <span class="instruction-text">Make sure your face is clearly visible</span>
+                        </li>
+                        <li>
+                            <div class="instruction-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <span class="instruction-text">Think of something that makes you happy</span>
+                        </li>
+                        <li>
+                            <div class="instruction-icon">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                            <span class="instruction-text">Our AI will analyze your photo and create a poem</span>
+                        </li>
+                        <li>
+                            <div class="instruction-icon">
+                                <i class="fas fa-print"></i>
+                            </div>
+                            <span class="instruction-text">Receive your beautiful printed poem card</span>
+                        </li>
+                    </ul>
+                    
+                    <!-- Language Selection -->
+                    <div class="language-selection">
+                        <h3><i class="fas fa-language"></i> Select Poem Language</h3>
+                        <div class="language-options">
+                            <label class="language-option">
+                                <input type="radio" name="language" value="english" checked>
+                                <span class="language-label">
+                                    <span class="flag">🇺🇸</span>
+                                    English
+                                </span>
+                            </label>
+                            <label class="language-option">
+                                <input type="radio" name="language" value="arabic">
+                                <span class="language-label">
+                                    <span class="flag">🇦🇪</span>
+                                    العربية (Emirati Arabic)
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p>Your photo and data are processed securely and not stored</p>
+                    </div>
+                </div>
+                
+                <button id="continue-btn" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> Continue to Camera
+                </button>
+                
+                <button id="back-to-start-btn" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+            </div>
+        </section>
+
+        <!-- Camera Section -->
+        <section id="camera-section" class="section">
+            <div class="camera-container">
+                <div class="header">
+                    <h1>Capture Your Photo</h1>
+                    <p>Position yourself in the frame and tap the camera button</p>
+                </div>
+                
+                <!-- Language Display -->
+                <div class="language-display">
+                    <i class="fas fa-language"></i>
+                    <span id="selected-language-display">English</span>
+                </div>
+                
+                <div class="camera-view">
+                    <div class="camera-frame">
+                        <video id="video" autoplay playsinline></video>
+                        <div class="capture-button" id="capture-btn">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="face-scanner"></div>
+                    </div>
+                    <canvas id="canvas" style="display:none;"></canvas>
+                </div>
+                
+                <div id="status" class="status">Camera ready! Position yourself and tap the camera button.</div>
+                
+                <div class="camera-actions">
+                    <button id="change-language-btn" class="btn btn-secondary">
+                        <i class="fas fa-language"></i> Change Language
+                    </button>
+                    <button id="back-to-instruction-btn" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Instructions
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results-section" class="section">
+            <div class="results-container">
+                <div class="header">
+                    <h1>Your AI Poem Card</h1>
+                    <p>Your personalized poem is ready!</p>
+                </div>
+
+                <!-- Language Display -->
+                <div class="language-display-result">
+                    <i class="fas fa-language"></i>
+                    <span id="result-language-display">English</span>
+                </div>
+
+                <div class="poem-card" id="poem-card">
+                    <div class="card-frame">
+                        <div class="card-border">
+                            <div class="card-content">
+                                <div class="image-container">
+                                    <img id="captured-image" alt="Your Photo">
+                                </div>
+                                
+                                <div class="poem-section">
+                                    <div class="poem-container">
+                                        <div class="poem-title">
+                                            <i class="fas fa-quote-left"></i>
+                                            <span id="poem-title-text">The Poetic Lens</span>
+                                            <i class="fas fa-quote-right"></i>
+                                        </div>
+                                        <div class="poem-content">
+                                            <div id="poem"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Attributes Section -->
+                                <div class="attributes-section">
+                                    <h3 id="attributes-title">Detected Features</h3>
+                                    <div class="attributes">
+                                        <div class="attribute">
+                                            <span class="label" id="emotion-label">Emotion:</span>
+                                            <span id="emotion" class="value">-</span>
+                                        </div>
+                                        <div class="attribute">
+                                            <span class="label" id="shirt-color-label">Shirt Color:</span>
+                                            <span id="shirt-color" class="value">-</span>
+                                        </div>
+                                        <div class="attribute">
+                                            <span class="label" id="hair-color-label">Hair Color:</span>
+                                            <span id="hair-color" class="value">-</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-footer">
+                                    <div class="event-logo">
+                                        <i class="fas fa-camera-retro"></i>
+                                        <span>AI Poetry Booth</span>
+                                    </div>
+                                    <div class="date" id="current-date"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button id="print-btn" class="btn btn-download">
+                        <i class="fas fa-print"></i> Print Card
+                    </button>
+                    <button id="download-btn" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Card
+                    </button>
+                    <button id="new-poem-btn" class="btn btn-primary">
+                        <i class="fas fa-redo"></i> Create Another
+                    </button>
+                    <button id="home-btn" class="btn btn-secondary">
+                        <i class="fas fa-home"></i> Home
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loading Overlay -->
+        <div id="loading-overlay" class="loading-overlay">
+            <div class="loading-content">
+                <div class="loading-spinner"></div>
+                <h3 id="loading-title">Creating Your Poem</h3>
+                <p id="loading-subtitle">Analyzing your image and generating poem...</p>
+                <div class="processing-steps">
+                    <div class="step active" id="step1">Detecting face...</div>
+                    <div class="step" id="step2">Analyzing features...</div>
+                    <div class="step" id="step3">Generating poem...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
